@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36121.58 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Track Unique Visitors to a Website problem", "Track Unique Visitors to a Website problem.csproj", "{F7711E2B-A85F-46D1-9B2F-6C6559F26279}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F7711E2B-A85F-46D1-9B2F-6C6559F26279}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F7711E2B-A85F-46D1-9B2F-6C6559F26279}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F7711E2B-A85F-46D1-9B2F-6C6559F26279}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F7711E2B-A85F-46D1-9B2F-6C6559F26279}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3EE9D57D-E19E-48E1-86E0-73EEDEF3227A}
+	EndGlobalSection
+EndGlobal
